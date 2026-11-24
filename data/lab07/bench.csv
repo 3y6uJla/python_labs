@@ -1,0 +1,20 @@
+task,n,impl,seconds
+sort,1000,sorted,0.000027
+sort,1000,bubble_sort,0.017349
+sort,1000,insertion_sort,0.009434
+sort,1000,selection_sort,0.007894
+sort,10000,sorted,0.000466
+sort,10000,bubble_sort,1.837859
+sort,10000,insertion_sort,0.887435
+sort,10000,selection_sort,0.699607
+sort,100000,sorted,0.008409
+sort,100000,bubble_sort,> 60
+sort,100000,insertion_sort,> 60
+sort,100000,selection_sort,> 60
+search,100000,linear_search,6.028848
+search,100000,sorted (для бинарного),0.008430
+search,100000,binary_search,0.010271
+two_sum,1000,two_sum_brute,0.012808
+two_sum,1000,two_sum_fast,0.000044
+two_sum,10000,two_sum_brute,1.293564
+two_sum,10000,two_sum_fast,0.000523
