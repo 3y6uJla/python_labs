@@ -33,9 +33,6 @@ def stack_push(st: list, item: Any) -> None:
 
     Вывод:
         None. Элемент добавляется в переданный список.
-
-    Асимптотика:
-        O(1)
     """
     st.append(item)
 
@@ -51,9 +48,6 @@ def stack_pop(st: list) -> Any:
 
     Ошибки:
         IndexError: если стек пуст.
-
-    Асимптотика:
-        O(1)
     """
     if stack_is_empty(st):
         raise IndexError("Нельзя снять элемент: стек пуст")
@@ -68,9 +62,6 @@ def stack_peek(st: list) -> Any | None:
 
     Вывод:
         Последний элемент списка или None, если список пуст.
-
-    Асимптотика:
-        O(1)
     """
     if stack_is_empty(st):
         return None
@@ -85,9 +76,6 @@ def stack_is_empty(st: list) -> bool:
 
     Вывод:
         True для пустого стека, иначе False.
-
-    Асимптотика:
-        O(1)
     """
     return not st
 
@@ -101,9 +89,6 @@ def queue_enqueue(q: deque, item: Any) -> None:
 
     Вывод:
         None. Элемент добавляется в переданную очередь справа.
-
-    Асимптотика:
-        O(1)
     """
     q.append(item)
 
@@ -119,9 +104,6 @@ def queue_dequeue(q: deque) -> Any:
 
     Ошибки:
         IndexError: если очередь пуста.
-
-    Асимптотика:
-        O(1)
     """
     if queue_is_empty(q):
         raise IndexError("Нельзя снять элемент: очередь пуста")
@@ -136,9 +118,6 @@ def queue_peek(q: deque) -> Any | None:
 
     Вывод:
         Первый элемент очереди или None, если очередь пуста.
-
-    Асимптотика:
-        O(1)
     """
     if queue_is_empty(q):
         return None
@@ -153,9 +132,6 @@ def queue_is_empty(q: deque) -> bool:
 
     Вывод:
         True для пустой очереди, иначе False.
-
-    Асимптотика:
-        O(1)
     """
     return not q
 
@@ -169,9 +145,6 @@ def is_balanced(s: str) -> bool:
     Вывод:
         True, если все скобки закрываются в правильном порядке.
         Для неверной последовательности возвращает False.
-
-    Асимптотика:
-        O(n)
     """
     st = []
     pairs = {")": "(", "]": "[", "}": "{"}
@@ -224,9 +197,6 @@ class Node:
 
         Вывод:
             None. Конструктор заполняет поля созданного узла.
-
-        Асимптотика:
-            O(1)
         """
         self.value = value
         self.next = next
@@ -240,9 +210,6 @@ def ll_from_list(values: list) -> Node | None:
 
     Вывод:
         Первый узел новой цепочки или None, если values пуст.
-
-    Асимптотика:
-        O(n)
     """
     head = None
     for value in reversed(values):
@@ -258,9 +225,6 @@ def ll_to_list(head: Node | None) -> list:
 
     Вывод:
         Список значений от головы до конца. Для пустой цепочки - [].
-
-    Асимптотика:
-        O(n)
     """
     values = []
     cur = head
@@ -278,9 +242,6 @@ def ll_length(head: Node | None) -> int:
 
     Вывод:
         Число узлов. Для пустой цепочки - 0.
-
-    Асимптотика:
-        O(n)
     """
     length = 0
     cur = head
@@ -299,9 +260,6 @@ def ll_prepend(head: Node | None, value: Any) -> Node:
 
     Вывод:
         Новый первый узел, который ссылается на прежнюю голову.
-
-    Асимптотика:
-        O(1)
     """
     return Node(value, head)
 
@@ -315,9 +273,6 @@ def ll_append(head: Node | None, value: Any) -> Node:
 
     Вывод:
         Прежнюю голову. Для пустой цепочки - созданный узел.
-
-    Асимптотика:
-        O(n)
     """
     if head is None:
         return Node(value)
@@ -342,9 +297,6 @@ def ll_insert(head: Node | None, idx: int, value: Any) -> Node:
 
     Ошибки:
         IndexError: если целый индекс меньше 0 или больше длины цепочки.
-
-    Асимптотика:
-        O(n)
     """
     if idx < 0:
         raise IndexError("Индекс вставки вне границ списка")
@@ -375,9 +327,6 @@ def ll_remove(head: Node | None, value: Any) -> Node | None:
 
     Ошибки:
         ValueError: если значение отсутствует, в том числе в пустой цепочке.
-
-    Асимптотика:
-        O(n)
     """
     prev = None
     cur = head
@@ -400,9 +349,6 @@ def ll_reverse(head: Node | None) -> Node | None:
 
     Вывод:
         Бывший последний узел как новую голову. Для пустой цепочки - None.
-
-    Асимптотика:
-        O(n)
     """
     prev = None
     cur = head
@@ -422,9 +368,6 @@ def ll_repr(head: Node | None) -> str:
 
     Вывод:
         Строку вида "[1] -> [2] -> None". Для пустой цепочки - строку "None".
-
-    Асимптотика:
-        O(n)
     """
     parts = []
     cur = head
@@ -523,9 +466,6 @@ def bench_queue(n: int) -> tuple[float, float]:
 
     Ошибки:
         TypeError: если n нельзя передать в range как целое число.
-
-    Асимптотика:
-        O(n*n)
     """
     lst = list(range(n))
     dq = deque(range(n))
@@ -545,9 +485,6 @@ def bench_prepend(n: int) -> tuple[float, float]:
 
     Ошибки:
         TypeError: если n нельзя передать в range как целое число.
-
-    Асимптотика:
-        O(n*n)
     """
     values = range(n)
     t_list = timeit.timeit(
@@ -576,9 +513,6 @@ def main() -> None:
 
     Ошибки:
         OSError: если не удалось создать каталог или записать файл.
-
-    Асимптотика:
-        O(n*n)
     """
     rows = []
     for n in (10_000, 100_000):

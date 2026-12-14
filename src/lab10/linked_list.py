@@ -15,9 +15,6 @@ class Node:
 
         Вывод:
             None. Конструктор заполняет поля созданного узла.
-
-        Асимптотика:
-            O(1)
         """
         self.value = value
         self.next = next
@@ -31,9 +28,6 @@ def ll_from_list(values: list) -> Node | None:
 
     Вывод:
         Первый узел новой цепочки или None, если values пуст.
-
-    Асимптотика:
-        O(n)
     """
     head = None
     for value in reversed(values):
@@ -49,9 +43,6 @@ def ll_to_list(head: Node | None) -> list:
 
     Вывод:
         Список значений от головы до конца. Для пустой цепочки - [].
-
-    Асимптотика:
-        O(n)
     """
     values = []
     cur = head
@@ -69,9 +60,6 @@ def ll_length(head: Node | None) -> int:
 
     Вывод:
         Число узлов. Для пустой цепочки - 0.
-
-    Асимптотика:
-        O(n)
     """
     length = 0
     cur = head
@@ -90,9 +78,6 @@ def ll_prepend(head: Node | None, value: Any) -> Node:
 
     Вывод:
         Новый первый узел, который ссылается на прежнюю голову.
-
-    Асимптотика:
-        O(1)
     """
     return Node(value, head)
 
@@ -106,9 +91,6 @@ def ll_append(head: Node | None, value: Any) -> Node:
 
     Вывод:
         Прежнюю голову. Для пустой цепочки - созданный узел.
-
-    Асимптотика:
-        O(n)
     """
     if head is None:
         return Node(value)
@@ -133,9 +115,6 @@ def ll_insert(head: Node | None, idx: int, value: Any) -> Node:
 
     Ошибки:
         IndexError: если целый индекс меньше 0 или больше длины цепочки.
-
-    Асимптотика:
-        O(n)
     """
     if idx < 0:
         raise IndexError("Индекс вставки вне границ списка")
@@ -166,9 +145,6 @@ def ll_remove(head: Node | None, value: Any) -> Node | None:
 
     Ошибки:
         ValueError: если значение отсутствует, в том числе в пустой цепочке.
-
-    Асимптотика:
-        O(n)
     """
     prev = None
     cur = head
@@ -191,9 +167,6 @@ def ll_reverse(head: Node | None) -> Node | None:
 
     Вывод:
         Бывший последний узел как новую голову. Для пустой цепочки - None.
-
-    Асимптотика:
-        O(n)
     """
     prev = None
     cur = head
@@ -213,9 +186,6 @@ def ll_repr(head: Node | None) -> str:
 
     Вывод:
         Строку вида "[1] -> [2] -> None". Для пустой цепочки - строку "None".
-
-    Асимптотика:
-        O(n)
     """
     parts = []
     cur = head

@@ -19,9 +19,6 @@ def bench_queue(n: int) -> tuple[float, float]:
 
     Ошибки:
         TypeError: если n нельзя передать в range как целое число.
-
-    Асимптотика:
-        O(n*n)
     """
     lst = list(range(n))
     dq = deque(range(n))
@@ -41,9 +38,6 @@ def bench_prepend(n: int) -> tuple[float, float]:
 
     Ошибки:
         TypeError: если n нельзя передать в range как целое число.
-
-    Асимптотика:
-        O(n*n)
     """
     values = range(n)
     t_list = timeit.timeit(
@@ -72,9 +66,6 @@ def main() -> None:
 
     Ошибки:
         OSError: если не удалось создать каталог или записать файл.
-
-    Асимптотика:
-        O(n*n)
     """
     rows = []
     for n in (10_000, 100_000):

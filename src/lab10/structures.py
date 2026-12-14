@@ -13,9 +13,6 @@ def stack_push(st: list, item: Any) -> None:
 
     Вывод:
         None. Элемент добавляется в переданный список.
-
-    Асимптотика:
-        O(1)
     """
     st.append(item)
 
@@ -31,9 +28,6 @@ def stack_pop(st: list) -> Any:
 
     Ошибки:
         IndexError: если стек пуст.
-
-    Асимптотика:
-        O(1)
     """
     if stack_is_empty(st):
         raise IndexError("Нельзя снять элемент: стек пуст")
@@ -48,9 +42,6 @@ def stack_peek(st: list) -> Any | None:
 
     Вывод:
         Последний элемент списка или None, если список пуст.
-
-    Асимптотика:
-        O(1)
     """
     if stack_is_empty(st):
         return None
@@ -65,9 +56,6 @@ def stack_is_empty(st: list) -> bool:
 
     Вывод:
         True для пустого стека, иначе False.
-
-    Асимптотика:
-        O(1)
     """
     return not st
 
@@ -81,9 +69,6 @@ def queue_enqueue(q: deque, item: Any) -> None:
 
     Вывод:
         None. Элемент добавляется в переданную очередь справа.
-
-    Асимптотика:
-        O(1)
     """
     q.append(item)
 
@@ -99,9 +84,6 @@ def queue_dequeue(q: deque) -> Any:
 
     Ошибки:
         IndexError: если очередь пуста.
-
-    Асимптотика:
-        O(1)
     """
     if queue_is_empty(q):
         raise IndexError("Нельзя снять элемент: очередь пуста")
@@ -116,9 +98,6 @@ def queue_peek(q: deque) -> Any | None:
 
     Вывод:
         Первый элемент очереди или None, если очередь пуста.
-
-    Асимптотика:
-        O(1)
     """
     if queue_is_empty(q):
         return None
@@ -133,9 +112,6 @@ def queue_is_empty(q: deque) -> bool:
 
     Вывод:
         True для пустой очереди, иначе False.
-
-    Асимптотика:
-        O(1)
     """
     return not q
 
@@ -149,9 +125,6 @@ def is_balanced(s: str) -> bool:
     Вывод:
         True, если все скобки закрываются в правильном порядке.
         Для неверной последовательности возвращает False.
-
-    Асимптотика:
-        O(n)
     """
     st = []
     pairs = {")": "(", "]": "[", "}": "{"}
